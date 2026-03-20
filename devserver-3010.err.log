@@ -1,0 +1,57 @@
+ ⚠ Warning: Next.js inferred your workspace root, but it may not be correct.
+ We detected multiple lockfiles and selected the directory of C:\Users\vidhy\OneDrive\Desktop\Z stream\.zencoder\package-lock.json as the root directory.
+ To silence this warning, set `outputFileTracingRoot` in your Next.js config, or consider removing one of the lockfiles if it's not needed.
+   See https://nextjs.org/docs/app/api-reference/config/next-config-js/output#caveats for more information.
+ Detected additional lockfiles: 
+   * C:\Users\vidhy\OneDrive\Desktop\Z stream\.zencoder\streaming-platform\package-lock.json
+
+RangeError: Failed to allocate memory
+    at new Promise (<anonymous>) {
+  code: 'ERR_MEMORY_ALLOCATION_FAILED'
+}
+ ⨯ unhandledRejection: RangeError: Failed to allocate memory
+    at new Promise (<anonymous>) {
+  code: 'ERR_MEMORY_ALLOCATION_FAILED'
+}
+ ⨯ unhandledRejection:  RangeError: Failed to allocate memory
+    at new Promise (<anonymous>) {
+  code: 'ERR_MEMORY_ALLOCATION_FAILED'
+}
+[RangeError: Failed to allocate memory] {
+  code: 'ERR_MEMORY_ALLOCATION_FAILED'
+}
+ ⨯ uncaughtException: [RangeError: Failed to allocate memory] {
+  code: 'ERR_MEMORY_ALLOCATION_FAILED'
+}
+ ⨯ uncaughtException:  [RangeError: Failed to allocate memory] {
+  code: 'ERR_MEMORY_ALLOCATION_FAILED'
+}
+[RangeError: Failed to allocate memory] {
+  code: 'ERR_MEMORY_ALLOCATION_FAILED'
+}
+ ⨯ uncaughtException: [RangeError: Failed to allocate memory] {
+  code: 'ERR_MEMORY_ALLOCATION_FAILED'
+}
+ ⨯ uncaughtException:  [RangeError: Failed to allocate memory] {
+  code: 'ERR_MEMORY_ALLOCATION_FAILED'
+}
+[RangeError: Failed to allocate memory] {
+  code: 'ERR_MEMORY_ALLOCATION_FAILED'
+}
+ ⨯ uncaughtException: [RangeError: Failed to allocate memory] {
+  code: 'ERR_MEMORY_ALLOCATION_FAILED'
+}
+ ⨯ uncaughtException:  [RangeError: Failed to allocate memory] {
+  code: 'ERR_MEMORY_ALLOCATION_FAILED'
+}
+[RangeError: Failed to allocate memory] {
+  code: 'ERR_MEMORY_ALLOCATION_FAILED'
+}
+ ⨯ uncaughtException: [RangeError: Failed to allocate memory] {
+  code: 'ERR_MEMORY_ALLOCATION_FAILED'
+}
+ ⨯ uncaughtException:  [RangeError: Failed to allocate memory] {
+  code: 'ERR_MEMORY_ALLOCATION_FAILED'
+}
+ ⚠ Found a change in next.config.js. Restarting the server to apply the changes...
+^C^C

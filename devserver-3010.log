@@ -1,0 +1,28 @@
+
+> streaming-platform@1.0.0 dev
+> next dev --port 3010
+
+   ▲ Next.js 15.5.13
+   - Local:        http://localhost:3010
+   - Network:      http://192.168.1.9:3010
+
+ ✓ Starting...
+ ✓ Ready in 5s
+ ○ Compiling / ...
+ ✓ Compiled / in 7.1s (1486 modules)
+ GET / 200 in 9517ms
+ ✓ Compiled in 14.3s (684 modules)
+ ✓ Compiled in 1416ms (684 modules)
+ ✓ Compiled in 2.8s (684 modules)
+ ✓ Compiled in 2.3s (684 modules)
+ ✓ Compiled in 3.7s (684 modules)
+ ✓ Compiled in 1747ms (684 modules)
+ ✓ Compiled in 3.2s (684 modules)
+ ✓ Compiled in 2.5s (684 modules)
+ ✓ Compiled in 5.7s (684 modules)
+   ▲ Next.js 15.5.13
+   - Local:        http://localhost:3010
+   - Network:      http://192.168.1.9:3010
+
+ ✓ Starting...
+ ✓ Ready in 10.9s
